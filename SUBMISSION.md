@@ -10,4 +10,6 @@ The contract chooses which regions to split and which to represent with one gray
 
 On a synthetic 4×4 raster the 37-bit encoding has a squared error of 7,500. The 65-bit encoding reproduces all 16 pixels exactly.
 
-[GitHub](https://github.com/Starling-spell/quadtree-palette-codec)
+StudioNet finalized deployment and both encoding calls. The deployed source matched GitHub, and the public decoder reproduced the expected pixels for each bit budget. GenVM lint and four direct tests passed, including validator rejection of changed source bytes and exhaustive comparisons across 24 rasters.
+
+[GitHub](https://github.com/Starling-spell/quadtree-palette-codec) · [StudioNet contract](https://explorer-studio.genlayer.com/address/0xF753549CB3bdf69b830bcF815D712819863323dD) · [Live verification](LIVE_PROOFS.md)
